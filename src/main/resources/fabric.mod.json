@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "jumpenchant",
+  "version": "${version}",
+  "name": "Jump Enchant",
+  "description": "Каждый прыжок случайно зачаровывает случайный предмет в инвентаре.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.jumpenchant.JumpEnchantMod"],
+    "client": ["com.example.jumpenchant.client.JumpEnchantClient"]
+  },
+  "mixins": ["jumpenchant.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
